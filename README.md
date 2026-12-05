@@ -56,18 +56,6 @@ Agente SNMP  →  API Flask  →  Supabase  →  Panel web
 
 ---
 
-## Estadísticas
-
-<div align="center">
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=pinkfrutilla&show_icons=true&theme=rose&hide_title=false&count_private=true&border_color=ff9ec7&title_color=ff5fa2&icon_color=ff69b4)
-
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=pinkfrutilla&layout=compact&theme=rose&hide_title=false&border_color=ff9ec7&title_color=ff5fa2)
-
-</div>
-
----
-
 ## Contacto
 
 <div align="center">
