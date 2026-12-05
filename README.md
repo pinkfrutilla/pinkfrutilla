@@ -1,66 +1,70 @@
 <div align="center">
 
-# 👋 Hola, soy Constanza Herrera
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff9ec7&height=190&section=header&text=hola,%20soy%20Coni%20%F0%9F%8C%B8&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-### Telecomunicaciones · Redes · Servicios Digitales
+### 🌸 PinkFrutilla 🌸
 
-[![GitHub](https://img.shields.io/badge/GitHub-pinkfrutilla-181717?style=for-the-badge&logo=github)](https://github.com/pinkfrutilla)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Constanza%20Herrera-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/constanza-herrera-1b3627211/)
-[![Email](https://img.shields.io/badge/Email-coni.b.hh2005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:coni.b.hh2005@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-pinkfrutilla-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinkfrutilla)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Constanza%20Herrera-ff8fbf?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/constanza-herrera-1b3627211/)
+[![Email](https://img.shields.io/badge/Email-¡escríbeme!-ff5fa2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:coni.b.hh2005@gmail.com)
 
 </div>
 
 ---
 
-## 🌱 Sobre mí
+## 💗 un poquito sobre mí
 
-- 🎓 Estudiante de **Telecomunicaciones y Servicios Digitales** en **INACAP**
-- 🌐 Me apasiona el **monitoreo de redes**, **SNMP** y los enlaces de **fibra óptica**
-- 🛠️ Construyo herramientas con **Python**, **Flask** y **Supabase**
-- 🐺 Desarrollando **FIBER-Audit**, auditoría de enlaces con switches Cisco
-- 💬 Pregúntame sobre redes, automatización o despliegues en la nube
+- 🎓 Estudio **Telecomunicaciones y Servicios Digitales** en **INACAP**
+- 🌐 Me encanta el **monitoreo de redes**, el **SNMP** y todo lo que tenga que ver con **fibra óptica**
+- 🛠️ Armo cositas con **Python**, **Flask** y **Supabase** (y de vez en cuando sufro con Docker 😅)
+- 🔎 Estoy con **FIBER-Audit**, mi proyecto favorito del momento
+- 💌 Si quieres hablar de redes, automatización o simplemente saludar, ¡escríbeme!
 
 ---
 
-## 🧰 Tecnologías
+## 🌷 mi stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-ff69b4?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-ff8fbf?style=for-the-badge&logo=flask&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-ffa6c9?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ff5fa2?style=for-the-badge&logo=docker&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-ff9ec7?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-ffc2db?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ff69b4?style=for-the-badge&logo=git&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-ff8fbf?style=for-the-badge&logo=html5&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Proyecto destacado
+## 💖 mi proyecto consentido
 
 ### 🔎 FIBER-Audit
 
-Auditoría de enlaces de fibra óptica en una maqueta con **switches Cisco 2960**.
-Un agente consulta el estado de los equipos por **SNMP**, envía los datos a una **API Flask** y los almacena en **Supabase**, desplegado en **Render** con Docker.
+Una auditoría de enlaces de fibra óptica en una maqueta con **switches Cisco 2960**.
+Un agente consulta a los equipos por **SNMP**, manda todo a una **API Flask** y lo guarda en **Supabase**. Después se despliega en **Render** con Docker ✨
 
 ```
-Agente SNMP  →  API Flask  →  Supabase  →  Panel web
+agente SNMP  →  API Flask  →  Supabase  →  panel web
 ```
-
-[![Ver repositorio](https://img.shields.io/badge/Ver%20repositorio-FIBER--Audit-2ea44f?style=for-the-badge&logo=github)](https://github.com/pinkfrutilla/FIBER-Audit)
-
----
-
-## 📊 Estadísticas
 
 <div align="center">
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=pinkfrutilla&show_icons=true&theme=rose&hide_title=false&count_private=true)
+[![Ver repositorio](https://img.shields.io/badge/ver%20FIBER--Audit-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinkfrutilla/FIBER-Audit)
 
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=pinkfrutilla&layout=compact&theme=rose&hide_title=false)
+</div>
+
+---
+
+## 📊 mis stats
+
+<div align="center">
+
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=pinkfrutilla&show_icons=true&theme=rose&hide_title=false&count_private=true&border_color=ff9ec7&title_color=ff5fa2&icon_color=ff69b4)
+
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=pinkfrutilla&layout=compact&theme=rose&hide_title=false&border_color=ff9ec7&title_color=ff5fa2)
 
 </div>
 
@@ -68,8 +72,10 @@ Agente SNMP  →  API Flask  →  Supabase  →  Panel web
 
 <div align="center">
 
-### ✨ Gracias por pasarte por aquí
+### 🌸 gracias por pasarte por aquí 🌸
 
 ![Visitas](https://komarev.com/ghpvc/?username=pinkfrutilla&style=for-the-badge&color=ff69b4)
+
+hecho con 💖 y bastante café ☕
 
 </div>
